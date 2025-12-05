@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>МУИТ — международное сотрудничество</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      window.currentUniversity = "MUIT";
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="../assets/logo-qinst.png" alt="Q.inst logo" />
+      </div>
+      <div class="search-box">
+        <input
+          type="text"
+          id="global-search"
+          placeholder="Введите текст для поиска по сайту..."
+        />
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="universities.html">Университеты</a>
+      <a href="program.html">Моя программа</a>
+    </nav>
+
+    <main>
+      <h1>МУИТ — международное сотрудничество</h1>
+
+      <div class="muit-tabs">
+        <a href="muit.html">Обзор</a>
+        <a href="muit-program.html">Академическая программа</a>
+        <a href="muit-admission.html">Поступление</a>
+        <a href="muit-3d.html">3D тур</a>
+        <a href="muit-international.html" class="active">Международное сотрудничество</a>
+      </div>
+
+      <p style="margin-top: 24px">
+        МУИТ активно развивает международное сотрудничество: студенты могут
+        участвовать в программах академической мобильности, обмена и двойных
+        дипломов с зарубежными университетами. Ниже представлены основные
+        направления сотрудничества по регионам.
+      </p>
+
+      <div class="continent-cards">
+        <div
+          class="continent-card"
+          onclick="showContinent('europe')"
+        >
+          <img src="../assets/europe-map.png" alt="Европа" />
+          <div class="continent-card-title">Европа</div>
+        </div>
+        <div
+          class="continent-card"
+          onclick="showContinent('asia')"
+        >
+          <img src="../assets/asia-map.png" alt="Азия" />
+          <div class="continent-card-title">Азия</div>
+        </div>
+        <div
+          class="continent-card"
+          onclick="showContinent('america')"
+        >
+          <img src="../assets/america-map.png" alt="Америка" />
+          <div class="continent-card-title">Америка</div>
+        </div>
+      </div>
+
+      <div id="continent-details" class="continent-details">
+        Нажмите на нужный континент, чтобы увидеть примеры программ
+        академической мобильности и обмена.
+      </div>
+    </main>
+
+    <div class="assistant-floating" id="assistant-btn">
+      <img src="../assets/bot-assistant.png" alt="ИИ консультант" />
+    </div>
+    <div class="chat-panel" id="chat-panel" style="display: none">
+      <div class="chat-header">
+        <span>ИИ консультант</span>
+        <button onclick="toggleChatPanel()">×</button>
+      </div>
+      <div class="chat-messages"></div>
+      <div class="chat-input-row">
+        <input
+          type="text"
+          id="chat-input"
+          placeholder="Спроси про международные программы..."
+        />
+        <button id="chat-send">></button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="chat.js"></script>
+    <script>
+      function showContinent(code) {
+        const details = document.getElementById("continent-details");
+        if (!details) return;
+
+        if (code === "europe") {
+          details.innerHTML =
+            "<strong>Европа.</strong> Студенты МУИТ могут проходить семестровое обучение в вузах-партнёрах в Польше, Чехии, Литве и других странах ЕС. Программы охватывают направления IT, кибербезопасность, телекоммуникации и бизнес-аналитику. Обучение ведётся на английском языке, часть дисциплин перезачитывается в МУИТ.";
+        } else if (code === "asia") {
+          details.innerHTML =
+            "<strong>Азия.</strong> Университет сотрудничает с вузами Южной Кореи, Турции, Китая и других стран Азии. Студенты могут участвовать в обменных программах по разработке программного обеспечения, сетевым технологиям и цифровому предпринимательству. Многие вузы предлагают стипендии для иностранных студентов.";
+        } else if (code === "america") {
+          details.innerHTML =
+            "<strong>Америка.</strong> Для мотивированных студентов доступны программы стажировок и краткосрочных курсов в университетах и IT-компаниях Северной Америки. Акцент делается на современных технологиях, стартап-проектах и командной разработке.";
+        }
+      }
+    </script>
+  </body>
+</html>

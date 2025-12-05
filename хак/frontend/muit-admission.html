@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>МУИТ — поступление</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      window.currentUniversity = "MUIT";
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="../assets/logo-qinst.png" alt="Q.inst logo" />
+      </div>
+      <div class="search-box">
+        <input
+          type="text"
+          id="global-search"
+          placeholder="Введите текст для поиска по сайту..."
+        />
+      </div>
+    </header>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="universities.html">Университеты</a>
+      <a href="program.html">Моя программа</a>
+    </nav>
+
+    <main>
+      <h1>МУИТ — поступление</h1>
+
+      <div class="muit-tabs">
+        <a href="muit.html">Обзор</a>
+        <a href="muit-program.html">Академическая программа</a>
+        <a href="muit-admission.html" class="active">Поступление</a>
+        <a href="muit-3d.html">3D тур</a>
+        <a href="muit-international.html">Международное сотрудничество</a>
+      </div>
+
+      <div class="accordion" style="margin-top: 24px">
+        <!-- Перечень документов -->
+        <div class="accordion-item open">
+          <div class="accordion-header">
+            <span>Перечень документов</span>
+            <span>▾</span>
+          </div>
+          <div class="accordion-content">
+            <ul>
+              <li>Заявление на имя ректора университета.</li>
+              <li>Документ об образовании (аттестат/диплом) с приложением.</li>
+              <li>Результаты ЕНТ или другого вступительного экзамена (при наличии).</li>
+              <li>Копия удостоверения личности.</li>
+              <li>Фотографии установленного образца.</li>
+              <li>Медицинская справка формы 075-У.</li>
+              <li>Документы, подтверждающие льготы (если есть).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Сроки подачи -->
+        <div class="accordion-item open">
+          <div class="accordion-header">
+            <span>Сроки подачи</span>
+            <span>▾</span>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Сроки подачи документов в МУИТ, как правило, устанавливаются на
+              период с <strong>13 по 20 августа</strong> (могут уточняться каждый год).
+              В этот период абитуриенты подают полный пакет документов, проходят
+              регистрацию и подтверждают участие в конкурсе.
+            </p>
+            <p>
+              Приёмная комиссия работает в установленном графике, поэтому важно
+              подготовить документы заранее и подать их в указанные сроки, чтобы
+              успешно пройти процедуру поступления.
+            </p>
+          </div>
+        </div>
+
+        <!-- Гранты и скидки -->
+        <div class="accordion-item open">
+          <div class="accordion-header">
+            <span>Гранты и скидки</span>
+            <span>▾</span>
+          </div>
+          <div class="accordion-content">
+            <p>
+              МУИТ предлагает различные формы финансовой поддержки:
+            </p>
+            <ul>
+              <li>
+                Государственные образовательные гранты на конкурентной основе.
+              </li>
+              <li>
+                Внутренние гранты и скидки для победителей олимпиад и конкурсов.
+              </li>
+              <li>
+                Скидки для активных студентов и участников проектов университета.
+              </li>
+            </ul>
+            <p>
+              Ежегодно университет проводит олимпиады среди учеников 10–12
+              классов. Победители и призёры получают скидки на обучение на весь
+              период или на первый год. Подробная информация публикуется на
+              официальном сайте МУИТ.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="assistant-floating" id="assistant-btn">
+      <img src="../assets/bot-assistant.png" alt="ИИ консультант" />
+    </div>
+    <div class="chat-panel" id="chat-panel" style="display: none">
+      <div class="chat-header">
+        <span>ИИ консультант</span>
+        <button onclick="toggleChatPanel()">×</button>
+      </div>
+      <div class="chat-messages"></div>
+      <div class="chat-input-row">
+        <input
+          type="text"
+          id="chat-input"
+          placeholder="Спроси про поступление в МУИТ..."
+        />
+        <button id="chat-send">></button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="chat.js"></script>
+  </body>
+</html>

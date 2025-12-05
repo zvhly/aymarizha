@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Q.inst — Моя программа</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+  <div class="logo">
+    <img src="../assets/logo-qinst.png" alt="Q.inst logo" />
+  </div>
+  <div class="search-box">
+    <input
+      type="text"
+      id="global-search-input"
+      placeholder="Введите текст..."
+    />
+  </div>
+</header>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="universities.html">Университеты</a>
+      <a href="program.html">Моя программа</a>
+    </nav>
+
+    <main>
+      <div class="program-search-box">
+        <input
+          type="text"
+          id="program-input"
+          placeholder="Введите программу которой вы заинтересовались..."
+        />
+      </div>
+
+      <div class="uni-toggle-row">
+        <label class="uni-toggle">
+          <input type="checkbox" value="KBTU" checked />
+          <span>КБТУ</span>
+        </label>
+        <label class="uni-toggle">
+          <input type="checkbox" value="UIB" checked />
+          <span>UIB</span>
+        </label>
+        <label class="uni-toggle">
+          <input type="checkbox" value="MUIT" checked />
+          <span>МУИТ</span>
+        </label>
+        <label class="uni-toggle">
+          <input type="checkbox" value="AITU" checked />
+          <span>AstanaIT (AITU)</span>
+        </label>
+      </div>
+
+      <p id="program-hint" style="margin-top: 16px; font-size: 14px">
+        Сейчас поддерживается сравнение программы
+        <strong>«Информационные системы»</strong>. Введите название и выберите
+        университеты.
+      </p>
+
+      <div id="program-table-container" style="margin-top: 16px"></div>
+    </main>
+
+    <!-- ассистент -->
+    <div class="assistant-floating" id="assistant-btn">
+      <img src="../assets/bot-assistant.png" alt="ИИ консультант" />
+    </div>
+
+    <div class="chat-panel" id="chat-panel" style="display: none">
+      <div class="chat-header">
+        <span>ИИ консультант</span>
+        <button onclick="toggleChatPanel()">×</button>
+      </div>
+      <div class="chat-messages"></div>
+      <div class="chat-input-row">
+        <input
+          type="text"
+          id="chat-input"
+          placeholder="Спроси про программу или вузы..."
+        />
+        <button id="chat-send">></button>
+      </div>
+    </div>
+
+   <script src="main.js"></script>
+<script src="chat.js"></script>
+<script src="program.js"></script>
+
+  </body>
+</html>
